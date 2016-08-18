@@ -13,3 +13,23 @@ A program classified as biology could have topics related to 3d printing technol
 
 Currently, NSF grants do not have meta data to group grants by industry.  AMT being an Association of Manufacturing Technology, is primarily interested reviewing Manufacturing related research grants. This application solves that problem by classifying grants into two buckets, Manufacturing and Other, thus saving a lot of otherwise manual work. 
 
+#Data acquisition
+Data for NSF grants is publicly available on their website in xml format by year: https://www.nsf.gov/awardsearch/download.jsp
+
+#Approach to the problem
+##Data processing:
+###Known Manufacturing data:
+Manufacturing research articles and papers and concepts associated with each articles. 
+
+###NSF Data
+Gather concepts for each of the NSF grants by running them through a text classification service or calculate TF-IDF.
+Apply machine learning techniques and use concepts/keywords from Known Manufacturing Data to classify unknown NSF grant data. 
+
+#Deliverables
+Code
+Paper
+Slide Deck
+
+
+
+
