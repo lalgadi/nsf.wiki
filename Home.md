@@ -17,13 +17,11 @@ Currently, NSF grants do not have meta data to group grants by industry.  AMT be
 Data for NSF grants is publicly available on their website in xml format by year: https://www.nsf.gov/awardsearch/download.jsp
 
 #Approach to the problem
-##Data processing:
-###Known Manufacturing data:
-Manufacturing research articles and papers and concepts associated with each articles. 
-
-###NSF Data
 Gather concepts for each of the NSF grants by running them through a text classification service or calculate TF-IDF.
 Apply machine learning techniques and use concepts/keywords from Known Manufacturing Data to classify unknown NSF grant data. 
+
+Known manufacturing data includes concepts and keywords retrieved from research articles and papers. 
+
 
 #Deliverables
 Code
